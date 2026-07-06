@@ -1,0 +1,5 @@
+.env
+crayfish-py/.env
+/node_modules
+crayfish-js/node_modules
+crayfish-js/.env

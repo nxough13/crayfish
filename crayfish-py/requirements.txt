@@ -1,0 +1,7 @@
+opencv-python
+gpiozero
+python-dotenv
+numpy
+requests
+ultralytics
+pyserial
